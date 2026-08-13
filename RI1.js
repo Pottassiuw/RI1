@@ -22,7 +22,7 @@ const personagens = [
 
   {
     nome: "Tony Stark",
-    codinome: "Homem de Ferro",
+    codinome: "Homem de Tungstênio",
     armaPrincipal: "Armadura tecnológica",
     armaSecundaria: "Repulsores",
     velocidade: 90,
